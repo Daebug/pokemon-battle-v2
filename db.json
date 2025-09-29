@@ -1,0 +1,678 @@
+{
+    "pokemons": [
+      {
+        "id": 1,
+        "name": "bulbasaur",
+        "base_experience": 64,
+        "height": 7,
+        "weight": 69,
+        "abilities": [
+          {
+            "ability": {
+              "name": "overgrow"
+            },
+            "is_hidden": false
+          },
+          {
+            "ability": {
+              "name": "chlorophyll"
+            },
+            "is_hidden": true
+          }
+        ],
+        "types": [
+          {
+            "type": {
+              "name": "grass"
+            }
+          },
+          {
+            "type": {
+              "name": "poison"
+            }
+          }
+        ],
+        "stats": [
+          {
+            "base_stat": 45,
+            "stat": {
+              "name": "hp"
+            }
+          },
+          {
+            "base_stat": 49,
+            "stat": {
+              "name": "attack"
+            }
+          },
+          {
+            "base_stat": 49,
+            "stat": {
+              "name": "defense"
+            }
+          },
+          {
+            "base_stat": 65,
+            "stat": {
+              "name": "special-attack"
+            }
+          },
+          {
+            "base_stat": 65,
+            "stat": {
+              "name": "special-defense"
+            }
+          },
+          {
+            "base_stat": 45,
+            "stat": {
+              "name": "speed"
+            }
+          }
+        ],
+        "sprites": {
+          "front_default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/1.png",
+          "back_default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/1.png",
+          "front_shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/1.png",
+          "back_shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/shiny/1.png",
+          "other": {
+            "official-artwork": {
+              "front_default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/1.png",
+              "front_shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/1.png"
+            }
+          }
+        },
+        "moves": [
+          {
+            "move": {
+              "name": "razor-wind",
+              "power": 80,
+              "accuracy": 100,
+              "damage_class": {
+                "name": "special"
+              },
+              "type": {
+                "name": "normal"
+              }
+            }
+          },
+          {
+            "move": {
+              "name": "vine-whip",
+              "power": 45,
+              "accuracy": 100,
+              "damage_class": {
+                "name": "physical"
+              },
+              "type": {
+                "name": "grass"
+              }
+            }
+          },
+          {
+            "move": {
+              "name": "tackle",
+              "power": 40,
+              "accuracy": 100,
+              "damage_class": {
+                "name": "physical"
+              },
+              "type": {
+                "name": "normal"
+              }
+            }
+          },
+          {
+            "move": {
+              "name": "growth",
+              "power": null,
+              "accuracy": null,
+              "damage_class": {
+                "name": "status"
+              },
+              "type": {
+                "name": "normal"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": 4,
+        "name": "charmander",
+        "base_experience": 62,
+        "height": 6,
+        "weight": 85,
+        "abilities": [
+          {
+            "ability": {
+              "name": "blaze"
+            },
+            "is_hidden": false
+          },
+          {
+            "ability": {
+              "name": "solar-power"
+            },
+            "is_hidden": true
+          }
+        ],
+        "types": [
+          {
+            "type": {
+              "name": "fire"
+            }
+          }
+        ],
+        "stats": [
+          {
+            "base_stat": 39,
+            "stat": {
+              "name": "hp"
+            }
+          },
+          {
+            "base_stat": 52,
+            "stat": {
+              "name": "attack"
+            }
+          },
+          {
+            "base_stat": 43,
+            "stat": {
+              "name": "defense"
+            }
+          },
+          {
+            "base_stat": 60,
+            "stat": {
+              "name": "special-attack"
+            }
+          },
+          {
+            "base_stat": 50,
+            "stat": {
+              "name": "special-defense"
+            }
+          },
+          {
+            "base_stat": 65,
+            "stat": {
+              "name": "speed"
+            }
+          }
+        ],
+        "sprites": {
+          "front_default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/4.png",
+          "back_default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/4.png",
+          "front_shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/4.png",
+          "back_shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/shiny/4.png",
+          "other": {
+            "official-artwork": {
+              "front_default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/4.png",
+              "front_shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/4.png"
+            }
+          }
+        },
+        "moves": [
+          {
+            "move": {
+              "name": "scratch",
+              "power": 40,
+              "accuracy": 100,
+              "damage_class": {
+                "name": "physical"
+              },
+              "type": {
+                "name": "normal"
+              }
+            }
+          },
+          {
+            "move": {
+              "name": "ember",
+              "power": 40,
+              "accuracy": 100,
+              "damage_class": {
+                "name": "special"
+              },
+              "type": {
+                "name": "fire"
+              }
+            }
+          },
+          {
+            "move": {
+              "name": "flamethrower",
+              "power": 90,
+              "accuracy": 100,
+              "damage_class": {
+                "name": "special"
+              },
+              "type": {
+                "name": "fire"
+              }
+            }
+          },
+          {
+            "move": {
+              "name": "growl",
+              "power": null,
+              "accuracy": 100,
+              "damage_class": {
+                "name": "status"
+              },
+              "type": {
+                "name": "normal"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": 7,
+        "name": "squirtle",
+        "base_experience": 63,
+        "height": 5,
+        "weight": 90,
+        "abilities": [
+          {
+            "ability": {
+              "name": "torrent"
+            },
+            "is_hidden": false
+          },
+          {
+            "ability": {
+              "name": "rain-dish"
+            },
+            "is_hidden": true
+          }
+        ],
+        "types": [
+          {
+            "type": {
+              "name": "water"
+            }
+          }
+        ],
+        "stats": [
+          {
+            "base_stat": 44,
+            "stat": {
+              "name": "hp"
+            }
+          },
+          {
+            "base_stat": 48,
+            "stat": {
+              "name": "attack"
+            }
+          },
+          {
+            "base_stat": 65,
+            "stat": {
+              "name": "defense"
+            }
+          },
+          {
+            "base_stat": 50,
+            "stat": {
+              "name": "special-attack"
+            }
+          },
+          {
+            "base_stat": 64,
+            "stat": {
+              "name": "special-defense"
+            }
+          },
+          {
+            "base_stat": 43,
+            "stat": {
+              "name": "speed"
+            }
+          }
+        ],
+        "sprites": {
+          "front_default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/7.png",
+          "back_default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/7.png",
+          "front_shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/7.png",
+          "back_shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/shiny/7.png",
+          "other": {
+            "official-artwork": {
+              "front_default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/7.png",
+              "front_shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/7.png"
+            }
+          }
+        },
+        "moves": [
+          {
+            "move": {
+              "name": "tackle",
+              "power": 40,
+              "accuracy": 100,
+              "damage_class": {
+                "name": "physical"
+              },
+              "type": {
+                "name": "normal"
+              }
+            }
+          },
+          {
+            "move": {
+              "name": "water-gun",
+              "power": 40,
+              "accuracy": 100,
+              "damage_class": {
+                "name": "special"
+              },
+              "type": {
+                "name": "water"
+              }
+            }
+          },
+          {
+            "move": {
+              "name": "hydro-pump",
+              "power": 110,
+              "accuracy": 80,
+              "damage_class": {
+                "name": "special"
+              },
+              "type": {
+                "name": "water"
+              }
+            }
+          },
+          {
+            "move": {
+              "name": "withdraw",
+              "power": null,
+              "accuracy": null,
+              "damage_class": {
+                "name": "status"
+              },
+              "type": {
+                "name": "water"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": 25,
+        "name": "pikachu",
+        "base_experience": 112,
+        "height": 4,
+        "weight": 60,
+        "abilities": [
+          {
+            "ability": {
+              "name": "static"
+            },
+            "is_hidden": false
+          },
+          {
+            "ability": {
+              "name": "lightning-rod"
+            },
+            "is_hidden": true
+          }
+        ],
+        "types": [
+          {
+            "type": {
+              "name": "electric"
+            }
+          }
+        ],
+        "stats": [
+          {
+            "base_stat": 35,
+            "stat": {
+              "name": "hp"
+            }
+          },
+          {
+            "base_stat": 55,
+            "stat": {
+              "name": "attack"
+            }
+          },
+          {
+            "base_stat": 40,
+            "stat": {
+              "name": "defense"
+            }
+          },
+          {
+            "base_stat": 50,
+            "stat": {
+              "name": "special-attack"
+            }
+          },
+          {
+            "base_stat": 50,
+            "stat": {
+              "name": "special-defense"
+            }
+          },
+          {
+            "base_stat": 90,
+            "stat": {
+              "name": "speed"
+            }
+          }
+        ],
+        "sprites": {
+          "front_default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/25.png",
+          "back_default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/25.png",
+          "front_shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/25.png",
+          "back_shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/shiny/25.png",
+          "other": {
+            "official-artwork": {
+              "front_default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/25.png",
+              "front_shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/25.png"
+            }
+          }
+        },
+        "moves": [
+          {
+            "move": {
+              "name": "quick-attack",
+              "power": 40,
+              "accuracy": 100,
+              "damage_class": {
+                "name": "physical"
+              },
+              "type": {
+                "name": "normal"
+              }
+            }
+          },
+          {
+            "move": {
+              "name": "thunderbolt",
+              "power": 90,
+              "accuracy": 100,
+              "damage_class": {
+                "name": "special"
+              },
+              "type": {
+                "name": "electric"
+              }
+            }
+          },
+          {
+            "move": {
+              "name": "thunder",
+              "power": 110,
+              "accuracy": 70,
+              "damage_class": {
+                "name": "special"
+              },
+              "type": {
+                "name": "electric"
+              }
+            }
+          },
+          {
+            "move": {
+              "name": "growl",
+              "power": null,
+              "accuracy": 100,
+              "damage_class": {
+                "name": "status"
+              },
+              "type": {
+                "name": "normal"
+              }
+            }
+          }
+        ]
+      },
+      {
+        "id": 133,
+        "name": "eevee",
+        "base_experience": 65,
+        "height": 3,
+        "weight": 65,
+        "abilities": [
+          {
+            "ability": {
+              "name": "run-away"
+            },
+            "is_hidden": false
+          },
+          {
+            "ability": {
+              "name": "adaptability"
+            },
+            "is_hidden": false
+          },
+          {
+            "ability": {
+              "name": "anticipation"
+            },
+            "is_hidden": true
+          }
+        ],
+        "types": [
+          {
+            "type": {
+              "name": "normal"
+            }
+          }
+        ],
+        "stats": [
+          {
+            "base_stat": 55,
+            "stat": {
+              "name": "hp"
+            }
+          },
+          {
+            "base_stat": 55,
+            "stat": {
+              "name": "attack"
+            }
+          },
+          {
+            "base_stat": 50,
+            "stat": {
+              "name": "defense"
+            }
+          },
+          {
+            "base_stat": 45,
+            "stat": {
+              "name": "special-attack"
+            }
+          },
+          {
+            "base_stat": 65,
+            "stat": {
+              "name": "special-defense"
+            }
+          },
+          {
+            "base_stat": 55,
+            "stat": {
+              "name": "speed"
+            }
+          }
+        ],
+        "sprites": {
+          "front_default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/133.png",
+          "back_default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/133.png",
+          "front_shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/shiny/133.png",
+          "back_shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/back/shiny/133.png",
+          "other": {
+            "official-artwork": {
+              "front_default": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/133.png",
+              "front_shiny": "https://raw.githubusercontent.com/PokeAPI/sprites/master/sprites/pokemon/other/official-artwork/shiny/133.png"
+            }
+          }
+        },
+        "moves": [
+          {
+            "move": {
+              "name": "tackle",
+              "power": 40,
+              "accuracy": 100,
+              "damage_class": {
+                "name": "physical"
+              },
+              "type": {
+                "name": "normal"
+              }
+            }
+          },
+          {
+            "move": {
+              "name": "quick-attack",
+              "power": 40,
+              "accuracy": 100,
+              "damage_class": {
+                "name": "physical"
+              },
+              "type": {
+                "name": "normal"
+              }
+            }
+          },
+          {
+            "move": {
+              "name": "swift",
+              "power": 60,
+              "accuracy": null,
+              "damage_class": {
+                "name": "special"
+              },
+              "type": {
+                "name": "normal"
+              }
+            }
+          },
+          {
+            "move": {
+              "name": "tail-whip",
+              "power": null,
+              "accuracy": 100,
+              "damage_class": {
+                "name": "status"
+              },
+              "type": {
+                "name": "normal"
+              }
+            }
+          }
+        ]
+      }
+    ],
+    "battleHistory": [],
+    "favorites": [],
+    "teams": []
+  }
